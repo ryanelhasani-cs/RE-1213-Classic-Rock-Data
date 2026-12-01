@@ -19,6 +19,14 @@ def main():
 
         print(f"\nSong: {song['Track']} — {song['Artist']}")
         print(f"Closest match: {int(distances.index[0])}s")
+        print("The smaller the distance, the closer the song is to the decade's average.")
+        print("Rough guide:")
+        print("0: Perfect match and represntative of the decade")
+        print("0 - 1: Very close")
+        print("1 - 2: Fairly close")
+        print("2 - 3: Moderately different")
+        print("3 - 4: Noticeably different")
+        print("4 +  : Yeah that's an outlier")
         print("\nClosest decades:")
         for decade, distance in distances.head(3).items():
             print(f"  {int(decade)}s: {distance:.2f}")
